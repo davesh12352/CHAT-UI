@@ -1,0 +1,81 @@
+<style>
+body{
+ background-color: azure;
+ justify-content: center;
+ height: 100px;
+}
+.chat-container{
+  width:350px;
+  background:white;
+  border-radius:10px;
+}
+
+.chat-header{
+  background:bisque;
+  color:black;
+  text-align:center;
+}
+
+.chat-body{
+  background:white;
+  height:300px;
+}
+
+.message{
+  margin-bottom:10px;
+  width:fit-content;
+  max-width:50%;
+}
+
+.left{
+  background:white;
+}
+
+.right{
+  background:blue;
+  color:white;
+  margin-left:auto;
+}
+
+
+.chat-input{
+  display:flex;
+  border-top: white;
+}
+
+.chat-input input{
+  flex:1;
+  padding:10px;
+}
+
+.chat-input button{
+  border:none;
+  background:blue;
+  color:white;
+  cursor:pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+  <div class="chat-header">
+    Simple Chat
+  </div>
+
+
+    <div class="message left">Hi, How are you?</div>
+    <div class="message right">I'm good ,You</div>
+    <div class="message left">Great ..</div>
+  
+
+  
+    <input type="text" placeholder="Type..">
+    <button>Send</button>
+
+
+</div>
+
+</body>
+</html>
